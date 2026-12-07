@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**Dawnrana95/Dawnrana95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Dawnrana95</h1>
+<h3 align="center">A passionate Web Developer from Bangladesh 🇧🇩</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  I'm a Full Stack Web Developer who loves building
+  modern and responsive web applications.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🌱 I’m learning and improving my web development skills
+- 💻 I work with React, JavaScript and Node.js
+- 🔭 Interested in Full Stack Development
+- 📫 GitHub: [@Dawnrana95](https://github.com/Dawnrana95)
+
+---
+
+### 🛠️ Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,mongodb,git,github,vscode" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dawnrana95&show_icons=true&theme=tokyonight)
+
+---
+
+### 🔥 My GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Dawnrana95&theme=tokyonight)
+
+---
+
+### 🤝 Connect with me
+
+<p>
+  <a href="https://github.com/Dawnrana95">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
