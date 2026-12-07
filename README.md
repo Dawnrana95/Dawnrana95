@@ -22,7 +22,7 @@
 ### 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,mongodb,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,react,vite,nodejs,express,mongodb,git,github,vscode" />
 </p>
 
 ---
