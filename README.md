@@ -11,8 +11,9 @@
 
 ### 👨‍💻 About Me
 
-- 🌱 I’m learning and improving my web development skills
+- 🌱 I’m learning and improving my web And App development skills
 - 💻 I work with React, JavaScript and Node.js
+- 💻 I work with C, C++ and Python
 - 🔭 Interested in Full Stack Development
 - 📫 GitHub: [@Dawnrana95](https://github.com/Dawnrana95)
 
